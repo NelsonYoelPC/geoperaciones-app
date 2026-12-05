@@ -1,0 +1,1022 @@
+[
+ {
+  "id": 1,
+  "codigo": "AG-001",
+  "nombre": "Coorporativo Principal Puno",
+  "departamento": "Puno",
+  "direccion": "Jr Junin Nº 129",
+  "lat": -15.8407499,
+  "lng": -70.0284053,
+  "radio": 100
+ },
+ {
+  "id": 2,
+  "codigo": "AG-002",
+  "nombre": "Oficina Puno",
+  "departamento": "Puno",
+  "direccion": "Av. El Sol N° 433",
+  "lat": -15.8343031,
+  "lng": -70.0237158,
+  "radio": 100
+ },
+ {
+  "id": 3,
+  "codigo": "AG-003",
+  "nombre": "Oficina Juliaca",
+  "departamento": "Puno",
+  "direccion": "Calle Tupac Amaru N° 850",
+  "lat": -15.4932157,
+  "lng": -70.1355925,
+  "radio": 100
+ },
+ {
+  "id": 4,
+  "codigo": "AG-004",
+  "nombre": "Oficina Macusani",
+  "departamento": "Puno",
+  "direccion": "Av. Centenario N° 110",
+  "lat": -14.0650603,
+  "lng": -70.4340891,
+  "radio": 100
+ },
+ {
+  "id": 5,
+  "codigo": "AG-005",
+  "nombre": "Oficina Ayaviri",
+  "departamento": "Puno",
+  "direccion": "Esquina Del Jr. Tacna y Jr. Arica S/N (Plaza de Armas Ayaviri)",
+  "lat": -14.8818666,
+  "lng": -70.5900305,
+  "radio": 100
+ },
+ {
+  "id": 6,
+  "codigo": "AG-006",
+  "nombre": "Oficina Azangaro",
+  "departamento": "Puno",
+  "direccion": "Jr. 28 de Julio Nº 265",
+  "lat": -14.9095481,
+  "lng": -70.1956033,
+  "radio": 100
+ },
+ {
+  "id": 7,
+  "codigo": "AG-007",
+  "nombre": "Oficina Asillo",
+  "departamento": "Puno",
+  "direccion": "Plaza de Armas S/N",
+  "lat": -14.7272398,
+  "lng": -70.3567731,
+  "radio": 100
+ },
+ {
+  "id": 8,
+  "codigo": "AG-008",
+  "nombre": "Oficina Ilave",
+  "departamento": "Puno",
+  "direccion": "Jr. 28 de Julio Nº 218",
+  "lat": -16.2344765,
+  "lng": -69.6749664,
+  "radio": 100
+ },
+ {
+  "id": 9,
+  "codigo": "AG-009",
+  "nombre": "Oficina Huancané",
+  "departamento": "Puno",
+  "direccion": "Jr. 19 de Setiembre Nº 101",
+  "lat": -15.0937543,
+  "lng": -69.5709734,
+  "radio": 100
+ },
+ {
+  "id": 10,
+  "codigo": "AG-010",
+  "nombre": "Oficina Taraco",
+  "departamento": "Puno",
+  "direccion": "JR.28 de Julio (Plaza de Armas)",
+  "lat": -15.2978079,
+  "lng": -69.9783213,
+  "radio": 100
+ },
+ {
+  "id": 11,
+  "codigo": "AG-011",
+  "nombre": "Oficina Acora",
+  "departamento": "Puno",
+  "direccion": "Av. Panamericana Nº 320",
+  "lat": -16.2723754,
+  "lng": -69.9035444,
+  "radio": 100
+ },
+ {
+  "id": 12,
+  "codigo": "AG-012",
+  "nombre": "Oficina Coata",
+  "departamento": "Puno",
+  "direccion": "Jr. Puno S/N Mz-D, L-2",
+  "lat": -15.5718581,
+  "lng": -69.9493299,
+  "radio": 100
+ },
+ {
+  "id": 13,
+  "codigo": "AG-013",
+  "nombre": "Oficina Yunguyo",
+  "departamento": "Puno",
+  "direccion": "Jr. Cusco Nº 330 (Plaza de Armas)",
+  "lat": -16.2442805,
+  "lng": -69.0926829,
+  "radio": 100
+ },
+ {
+  "id": 14,
+  "codigo": "AG-014",
+  "nombre": "Oficina Sandia",
+  "departamento": "Puno",
+  "direccion": "Jr. Antonio Raymondi y Jr. Puno",
+  "lat": -13.833333,
+  "lng": -69.333333,
+  "radio": 100
+ },
+ {
+  "id": 15,
+  "codigo": "AG-015",
+  "nombre": "EOB Cabanillas",
+  "departamento": "Puno",
+  "direccion": "JR. San Roman Nº165",
+  "lat": -15.8266778,
+  "lng": -70.6433537,
+  "radio": 100
+ },
+ {
+  "id": 16,
+  "codigo": "AG-016",
+  "nombre": "EOB Crucero",
+  "departamento": "Puno",
+  "direccion": "Av. Inca 103 - Ref. Plaza Libertad/Plaza de Armas",
+  "lat": -14.3508047,
+  "lng": -69.9293371,
+  "radio": 100
+ },
+ {
+  "id": 17,
+  "codigo": "AG-017",
+  "nombre": "EOB Jose Domingo Choquehuanca",
+  "departamento": "Puno",
+  "direccion": "Jr. Guillermo Zaa S/N",
+  "lat": -15.0353987,
+  "lng": -70.3312734,
+  "radio": 100
+ },
+ {
+  "id": 18,
+  "codigo": "AG-018",
+  "nombre": "EOB Juli",
+  "departamento": "Puno",
+  "direccion": "Jr. Loyola S/N esquina con Jr. Asunción 102 (Plaza de armas)",
+  "lat": -16.2133328,
+  "lng": -69.4592266,
+  "radio": 100
+ },
+ {
+  "id": 19,
+  "codigo": "AG-019",
+  "nombre": "EOB Lampa",
+  "departamento": "Puno",
+  "direccion": "Jr. Bolognesi Nº218 (Plaza Grau)",
+  "lat": -15.416667,
+  "lng": -70.583333,
+  "radio": 100
+ },
+ {
+  "id": 20,
+  "codigo": "AG-020",
+  "nombre": "EOB Macari",
+  "departamento": "Puno",
+  "direccion": "Plaza Justo P. Riquelme Nº 103",
+  "lat": -14.7708759,
+  "lng": -70.9025677,
+  "radio": 100
+ },
+ {
+  "id": 21,
+  "codigo": "AG-021",
+  "nombre": "EOB Mañazo",
+  "departamento": "Puno",
+  "direccion": "Jr. Lima S/N Ref. Plaza de armas",
+  "lat": -15.8011797,
+  "lng": -70.3434523,
+  "radio": 100
+ },
+ {
+  "id": 22,
+  "codigo": "AG-022",
+  "nombre": "EOB Moho",
+  "departamento": "Puno",
+  "direccion": "Calle Lima S/N",
+  "lat": -15.3549442,
+  "lng": -69.4058564,
+  "radio": 100
+ },
+ {
+  "id": 23,
+  "codigo": "AG-023",
+  "nombre": "EOB Muñani",
+  "departamento": "Puno",
+  "direccion": "José Carlos Mariategui SN",
+  "lat": -14.7692467,
+  "lng": -69.9507322,
+  "radio": 100
+ },
+ {
+  "id": 24,
+  "codigo": "AG-024",
+  "nombre": "EOB Nuñoa",
+  "departamento": "Puno",
+  "direccion": "Esquina Jr. Puno y Jr. Arica S/N",
+  "lat": -14.3774034,
+  "lng": -70.711518,
+  "radio": 100
+ },
+ {
+  "id": 25,
+  "codigo": "AG-025",
+  "nombre": "EOB Orurillo",
+  "departamento": "Puno",
+  "direccion": "Jr. San francisco S/N Plaza de armas",
+  "lat": -14.7275099,
+  "lng": -70.5117406,
+  "radio": 100
+ },
+ {
+  "id": 26,
+  "codigo": "AG-026",
+  "nombre": "EOB Putina",
+  "departamento": "Puno",
+  "direccion": "Jr. Ayacucho 103",
+  "lat": -14.7211647,
+  "lng": -69.7975441,
+  "radio": 100
+ },
+ {
+  "id": 27,
+  "codigo": "AG-027",
+  "nombre": "EOB San Anton",
+  "departamento": "Puno",
+  "direccion": "Av. Túpac Amaru S/N Lote 27 Mz F",
+  "lat": -14.5196208,
+  "lng": -70.2502627,
+  "radio": 100
+ },
+ {
+  "id": 28,
+  "codigo": "AG-028",
+  "nombre": "EOB Santa Lucia",
+  "departamento": "Puno",
+  "direccion": "Av. Elisban Gutierrez Nº 142",
+  "lat": -15.584065,
+  "lng": -70.6162631,
+  "radio": 100
+ },
+ {
+  "id": 29,
+  "codigo": "AG-029",
+  "nombre": "EOB Coasa",
+  "departamento": "Puno",
+  "direccion": "Esquina Av. San Francisco con Jr. Estudiantil",
+  "lat": -13.9873517,
+  "lng": -70.0183368,
+  "radio": 100
+ },
+ {
+  "id": 30,
+  "codigo": "AG-030",
+  "nombre": "EOB Ollachea",
+  "departamento": "Puno",
+  "direccion": "Jr. Alvizuri SN, a media cuadra de plaza de armas.",
+  "lat": -13.7940318,
+  "lng": -70.4721998,
+  "radio": 100
+ },
+ {
+  "id": 31,
+  "codigo": "AG-031",
+  "nombre": "EOB Putinapunco",
+  "departamento": "Puno",
+  "direccion": "Jr. Independencia S/N, MZ-4",
+  "lat": -14.1140821,
+  "lng": -69.0471018,
+  "radio": 100
+ },
+ {
+  "id": 32,
+  "codigo": "AG-032",
+  "nombre": "EOB Desaguadero",
+  "departamento": "Puno",
+  "direccion": "Av. Panamericana Nº 325",
+  "lat": -16.5649553,
+  "lng": -69.0402279,
+  "radio": 100
+ },
+ {
+  "id": 33,
+  "codigo": "AG-033",
+  "nombre": "Oficina Chachapoyas",
+  "departamento": "Amazonas",
+  "direccion": "Jr. Libertad Nº 801",
+  "lat": -6.2293587,
+  "lng": -77.8723889,
+  "radio": 100
+ },
+ {
+  "id": 34,
+  "codigo": "AG-034",
+  "nombre": "Oficina Rodriguez de Mendoza",
+  "departamento": "Amazonas",
+  "direccion": "Jr. Blas Valera Nº 414",
+  "lat": -6.397312,
+  "lng": -77.4800893,
+  "radio": 100
+ },
+ {
+  "id": 35,
+  "codigo": "AG-035",
+  "nombre": "EOB Bagua",
+  "departamento": "Amazonas",
+  "direccion": "Lote 1A, Mz. 220 (JR. COMERCIO)",
+  "lat": -5.0414506,
+  "lng": -78.3903932,
+  "radio": 100
+ },
+ {
+  "id": 36,
+  "codigo": "AG-036",
+  "nombre": "EOB Bagua Grande",
+  "departamento": "Amazonas",
+  "direccion": "Jr. San Martin Nº 448",
+  "lat": -5.8248271,
+  "lng": -78.4443168,
+  "radio": 100
+ },
+ {
+  "id": 37,
+  "codigo": "AG-037",
+  "nombre": "Oficina Andahuaylas",
+  "departamento": "Apurímac",
+  "direccion": "Jr. Alfonso Ugarte Nº 328",
+  "lat": -13.7776943,
+  "lng": -73.4285412,
+  "radio": 100
+ },
+ {
+  "id": 38,
+  "codigo": "AG-038",
+  "nombre": "EOB Uripa",
+  "departamento": "Apurímac",
+  "direccion": "Av. Micaela Bastidas S/N",
+  "lat": -13.5327775,
+  "lng": -73.6778962,
+  "radio": 100
+ },
+ {
+  "id": 39,
+  "codigo": "AG-039",
+  "nombre": "EOB Abancay",
+  "departamento": "Apurímac",
+  "direccion": "Jr. Cusco 109",
+  "lat": -13.6355602,
+  "lng": -72.8792484,
+  "radio": 100
+ },
+ {
+  "id": 40,
+  "codigo": "AG-040",
+  "nombre": "Oficina Cerro Colorado",
+  "departamento": "Arequipa",
+  "direccion": "Av. Aviacion MZ-A, L-54, Zona A",
+  "lat": -16.297999,
+  "lng": -71.573948,
+  "radio": 100
+ },
+ {
+  "id": 41,
+  "codigo": "AG-041",
+  "nombre": "Oficina La Joya",
+  "departamento": "Arequipa",
+  "direccion": "Pueblo Joven el Triunfo - ZONA \"C\" MANZANA \"A\" LOTE 4",
+  "lat": -16.725199,
+  "lng": -71.8611638,
+  "radio": 100
+ },
+ {
+  "id": 42,
+  "codigo": "AG-042",
+  "nombre": "Oficina Aplao",
+  "departamento": "Arequipa",
+  "direccion": "Av. 3 de Abril S/N, MZ-C2, L-3A",
+  "lat": -16.0170279,
+  "lng": -72.5307193,
+  "radio": 100
+ },
+ {
+  "id": 43,
+  "codigo": "AG-043",
+  "nombre": "Oficina Chivay",
+  "departamento": "Arequipa",
+  "direccion": "Calle Bolognesi N° 608",
+  "lat": -15.6416788,
+  "lng": -71.5730626,
+  "radio": 100
+ },
+ {
+  "id": 44,
+  "codigo": "AG-044",
+  "nombre": "Oficina Camaná",
+  "departamento": "Arequipa",
+  "direccion": "Jr. Nicolas de Pierola Nº 164",
+  "lat": -16.416667,
+  "lng": -72.833333,
+  "radio": 100
+ },
+ {
+  "id": 45,
+  "codigo": "AG-045",
+  "nombre": "EOB Chuquibamba",
+  "departamento": "Arequipa",
+  "direccion": "Av. Alameda Mz W1 Lote 4",
+  "lat": -16.0369267,
+  "lng": -72.7997112,
+  "radio": 100
+ },
+ {
+  "id": 46,
+  "codigo": "AG-046",
+  "nombre": "Oficina Ayacucho",
+  "departamento": "Ayacucho",
+  "direccion": "JR. 9 de Diciembre Nº 431",
+  "lat": -13.1604269,
+  "lng": -74.2256973,
+  "radio": 100
+ },
+ {
+  "id": 47,
+  "codigo": "AG-047",
+  "nombre": "Oficina Los Morochucos",
+  "departamento": "Ayacucho",
+  "direccion": "Jr. Los Libertadores S/N",
+  "lat": -13.5574843,
+  "lng": -74.1955963,
+  "radio": 100
+ },
+ {
+  "id": 48,
+  "codigo": "AG-048",
+  "nombre": "Oficina Tambo",
+  "departamento": "Ayacucho",
+  "direccion": "Plaza de Armas S/N",
+  "lat": -12.9221917,
+  "lng": -74.0213903,
+  "radio": 100
+ },
+ {
+  "id": 49,
+  "codigo": "AG-049",
+  "nombre": "Oficina Cora Cora",
+  "departamento": "Ayacucho",
+  "direccion": "Jr. Miguel Grau Nº 417",
+  "lat": -14.8023516,
+  "lng": -73.7826477,
+  "radio": 100
+ },
+ {
+  "id": 50,
+  "codigo": "AG-050",
+  "nombre": "EOB Huanta",
+  "departamento": "Ayacucho",
+  "direccion": "Jr. Miguel Untiveros Nº 532",
+  "lat": -12.5563049,
+  "lng": -74.1215201,
+  "radio": 100
+ },
+ {
+  "id": 51,
+  "codigo": "AG-051",
+  "nombre": "EOB Puquio",
+  "departamento": "Ayacucho",
+  "direccion": "Jr. Sancos N° 275",
+  "lat": -14.6856267,
+  "lng": -73.9943898,
+  "radio": 100
+ },
+ {
+  "id": 52,
+  "codigo": "AG-052",
+  "nombre": "Oficina Cajamarca",
+  "departamento": "Cajamarca",
+  "direccion": "Jr. Apurimac Nº 888",
+  "lat": -7.1593508,
+  "lng": -78.5217101,
+  "radio": 100
+ },
+ {
+  "id": 53,
+  "codigo": "AG-053",
+  "nombre": "Oficina Cajabamba",
+  "departamento": "Cajamarca",
+  "direccion": "Jr. Caceres N° 592",
+  "lat": -7.6237879,
+  "lng": -78.0460063,
+  "radio": 100
+ },
+ {
+  "id": 54,
+  "codigo": "AG-054",
+  "nombre": "Oficina Chota",
+  "departamento": "Cajamarca",
+  "direccion": "Jr. Mariscal Castilla N° 411",
+  "lat": -6.4526435,
+  "lng": -78.9609274,
+  "radio": 100
+ },
+ {
+  "id": 55,
+  "codigo": "AG-055",
+  "nombre": "Oficina Cutervo",
+  "departamento": "Cajamarca",
+  "direccion": "Jr. 22 de Octubre N° 1171",
+  "lat": -6.2020093,
+  "lng": -78.789661,
+  "radio": 100
+ },
+ {
+  "id": 56,
+  "codigo": "AG-056",
+  "nombre": "Oficina Jaen",
+  "departamento": "Cajamarca",
+  "direccion": "Jr. Simón Bolivar Nº 1276",
+  "lat": -5.6847565,
+  "lng": -79.0621897,
+  "radio": 100
+ },
+ {
+  "id": 57,
+  "codigo": "AG-057",
+  "nombre": "EOB Celendin",
+  "departamento": "Cajamarca",
+  "direccion": "Jr. 2 De Mayo Nº 613",
+  "lat": -6.8654239,
+  "lng": -78.1454637,
+  "radio": 100
+ },
+ {
+  "id": 58,
+  "codigo": "AG-058",
+  "nombre": "EOB Pedro Galvez",
+  "departamento": "Cajamarca",
+  "direccion": "JR. Miguel Grau N°413",
+  "lat": -7.3359792,
+  "lng": -78.1705168,
+  "radio": 100
+ },
+ {
+  "id": 59,
+  "codigo": "AG-059",
+  "nombre": "EOB Santa Cruz",
+  "departamento": "Cajamarca",
+  "direccion": "Jr. Zarumilla Nº 249",
+  "lat": -6.6240189,
+  "lng": -78.9452718,
+  "radio": 100
+ },
+ {
+  "id": 60,
+  "codigo": "AG-060",
+  "nombre": "EOB San Miguel",
+  "departamento": "Cajamarca",
+  "direccion": "Jr. Sucre S/N Mz-17, Sub L-3 (Esquina Jr. Sucre y Pedro Novoa)",
+  "lat": -6.9992401,
+  "lng": -78.8505568,
+  "radio": 100
+ },
+ {
+  "id": 61,
+  "codigo": "AG-061",
+  "nombre": "EOB Tacabamba",
+  "departamento": "Cajamarca",
+  "direccion": "Lt-13, Mz-A16 (Jr. Dos De Mayo 1ra Cuadra)",
+  "lat": -6.3936332,
+  "lng": -78.5596366,
+  "radio": 100
+ },
+ {
+  "id": 62,
+  "codigo": "AG-062",
+  "nombre": "EOB Bambamarca",
+  "departamento": "Cajamarca",
+  "direccion": "Jr. San Martin N° 318",
+  "lat": -6.6795822,
+  "lng": -78.5191613,
+  "radio": 100
+ },
+ {
+  "id": 63,
+  "codigo": "AG-063",
+  "nombre": "Oficina Espinar",
+  "departamento": "Cusco",
+  "direccion": "Jr. Cusco Nº 401 – C",
+  "lat": -14.789373,
+  "lng": -71.4006691,
+  "radio": 100
+ },
+ {
+  "id": 64,
+  "codigo": "AG-064",
+  "nombre": "Oficina Sicuani",
+  "departamento": "Cusco",
+  "direccion": "Av. Centenario Nº 236",
+  "lat": -14.273682,
+  "lng": -71.2333303,
+  "radio": 100
+ },
+ {
+  "id": 65,
+  "codigo": "AG-065",
+  "nombre": "Oficina Santo Tomas",
+  "departamento": "Cusco",
+  "direccion": "Av. Siglo XX Nº 108",
+  "lat": -14.62291,
+  "lng": -72.1939678,
+  "radio": 100
+ },
+ {
+  "id": 66,
+  "codigo": "AG-066",
+  "nombre": "Oficina Cachimayo San Sebastian",
+  "departamento": "Cusco",
+  "direccion": "Prolongación Av. De la Cultura F-04-1, Urb. Cachimayo",
+  "lat": -13.5300534,
+  "lng": -71.9373475,
+  "radio": 100
+ },
+ {
+  "id": 67,
+  "codigo": "AG-067",
+  "nombre": "EOB Calca",
+  "departamento": "Cusco",
+  "direccion": "Calle Espinar Nº 323 - Centro comercial Kancha",
+  "lat": -12.9397785,
+  "lng": -72.058177,
+  "radio": 100
+ },
+ {
+  "id": 68,
+  "codigo": "AG-068",
+  "nombre": "EOB Livitaca",
+  "departamento": "Cusco",
+  "direccion": "Plaza de Armas S/N",
+  "lat": -14.3125581,
+  "lng": -71.6893275,
+  "radio": 100
+ },
+ {
+  "id": 69,
+  "codigo": "AG-069",
+  "nombre": "EOB Ocongate",
+  "departamento": "Cusco",
+  "direccion": "Calle Libertad S/N",
+  "lat": -13.6836904,
+  "lng": -71.2695947,
+  "radio": 100
+ },
+ {
+  "id": 70,
+  "codigo": "AG-070",
+  "nombre": "EOB Anta",
+  "departamento": "Cusco",
+  "direccion": "Jr. Jaquijiahuana N° 336",
+  "lat": -13.5,
+  "lng": -72.333333,
+  "radio": 100
+ },
+ {
+  "id": 71,
+  "codigo": "AG-071",
+  "nombre": "EOB Urcos",
+  "departamento": "Cusco",
+  "direccion": "JR. Arica N° 180",
+  "lat": -13.6879188,
+  "lng": -71.6256522,
+  "radio": 100
+ },
+ {
+  "id": 72,
+  "codigo": "AG-072",
+  "nombre": "EOB Lircay",
+  "departamento": "Huancavelica",
+  "direccion": "JR. Mariscal Sucre Nº 334 Barrio Bellavista",
+  "lat": -12.9896113,
+  "lng": -74.7204757,
+  "radio": 100
+ },
+ {
+  "id": 73,
+  "codigo": "AG-073",
+  "nombre": "EOB Acobamba",
+  "departamento": "Huancavelica",
+  "direccion": "Av. San Martin Nº 187",
+  "lat": -12.7517282,
+  "lng": -74.6936452,
+  "radio": 100
+ },
+ {
+  "id": 74,
+  "codigo": "AG-074",
+  "nombre": "EOB Pampas",
+  "departamento": "Huancavelica",
+  "direccion": "Jr. Grau 169 (Plaza de Armas Pampas)",
+  "lat": -12.3994567,
+  "lng": -74.869714,
+  "radio": 100
+ },
+ {
+  "id": 75,
+  "codigo": "AG-075",
+  "nombre": "Oficina Huanuco",
+  "departamento": "Huánuco",
+  "direccion": "Jr. General Prado N° 872",
+  "lat": -9.9262231,
+  "lng": -76.2455498,
+  "radio": 100
+ },
+ {
+  "id": 76,
+  "codigo": "AG-076",
+  "nombre": "Oficina Tingo maria",
+  "departamento": "Huánuco",
+  "direccion": "Av. Raymondi N° 605",
+  "lat": -9.2932094,
+  "lng": -75.9994655,
+  "radio": 100
+ },
+ {
+  "id": 77,
+  "codigo": "AG-077",
+  "nombre": "Oficina Panao",
+  "departamento": "Huánuco",
+  "direccion": "Calle Pachitea N° 519 – Lt. 10, Mz. F519-A",
+  "lat": -10.1606299,
+  "lng": -75.8791994,
+  "radio": 100
+ },
+ {
+  "id": 78,
+  "codigo": "AG-078",
+  "nombre": "Oficina Ambo",
+  "departamento": "Huánuco",
+  "direccion": "Jr. 28 de Julio 611",
+  "lat": -10.1292371,
+  "lng": -76.2044982,
+  "radio": 100
+ },
+ {
+  "id": 79,
+  "codigo": "AG-079",
+  "nombre": "EOB Aucayacu",
+  "departamento": "Huánuco",
+  "direccion": "Av. Las Americas Nº 544",
+  "lat": -8.9362088,
+  "lng": -76.1161104,
+  "radio": 100
+ },
+ {
+  "id": 80,
+  "codigo": "AG-080",
+  "nombre": "Oficina Huancayo",
+  "departamento": "Junín",
+  "direccion": "AV. Mariscal Castilla N°1651",
+  "lat": -12.068098,
+  "lng": -75.2100953,
+  "radio": 100
+ },
+ {
+  "id": 81,
+  "codigo": "AG-081",
+  "nombre": "Oficina Pichanaqui",
+  "departamento": "Junín",
+  "direccion": "AV. Marginal N° 540",
+  "lat": -10.9257588,
+  "lng": -74.8731523,
+  "radio": 100
+ },
+ {
+  "id": 82,
+  "codigo": "AG-082",
+  "nombre": "Oficina Satipo",
+  "departamento": "Junín",
+  "direccion": "Jr. Ricardo Palma N° 482",
+  "lat": -11.5538237,
+  "lng": -74.1181641,
+  "radio": 100
+ },
+ {
+  "id": 83,
+  "codigo": "AG-083",
+  "nombre": "Oficina Tarma",
+  "departamento": "Junín",
+  "direccion": "Jr. Lima Nº 564",
+  "lat": -11.2518076,
+  "lng": -75.6947021,
+  "radio": 100
+ },
+ {
+  "id": 84,
+  "codigo": "AG-084",
+  "nombre": "Oficina Huancayo Santa",
+  "departamento": "Junín",
+  "direccion": "Av. Ferrocarril Nº 1485 - 1487",
+  "lat": -12.0614367,
+  "lng": -75.2093595,
+  "radio": 100
+ },
+ {
+  "id": 85,
+  "codigo": "AG-085",
+  "nombre": "EOB Chupaca",
+  "departamento": "Junín",
+  "direccion": "JR CORONEL GUERRA N° 148",
+  "lat": -12.16339,
+  "lng": -75.381125,
+  "radio": 100
+ },
+ {
+  "id": 86,
+  "codigo": "AG-086",
+  "nombre": "EOB Pangoa",
+  "departamento": "Junín",
+  "direccion": "Calle 28 de julio N° 561 con Av. España Mz-25 Pangoa - Satipo",
+  "lat": -11.42842,
+  "lng": -74.4885836,
+  "radio": 100
+ },
+ {
+  "id": 87,
+  "codigo": "AG-087",
+  "nombre": "EOB Jauja",
+  "departamento": "Junín",
+  "direccion": "Av. 28 de Julio Nº 120",
+  "lat": -11.7132939,
+  "lng": -75.4745483,
+  "radio": 100
+ },
+ {
+  "id": 88,
+  "codigo": "AG-088",
+  "nombre": "EOB Chanchamayo",
+  "departamento": "Junín",
+  "direccion": "Jr. Junin Nº 157 La Merced",
+  "lat": -11.0565206,
+  "lng": -75.328118,
+  "radio": 100
+ },
+ {
+  "id": 89,
+  "codigo": "AG-089",
+  "nombre": "EOB Ilo",
+  "departamento": "Moquegua",
+  "direccion": "Calle Zepita Nº 534",
+  "lat": -17.645838,
+  "lng": -71.3452665,
+  "radio": 100
+ },
+ {
+  "id": 90,
+  "codigo": "AG-090",
+  "nombre": "EOB Moquegua",
+  "departamento": "Moquegua",
+  "direccion": "Jr Lima N°676",
+  "lat": -17.1938133,
+  "lng": -70.934615,
+  "radio": 100
+ },
+ {
+  "id": 91,
+  "codigo": "AG-091",
+  "nombre": "EOB Huamachuco",
+  "departamento": "La Libertad",
+  "direccion": "Jr. Leoncio Prado Nº 819",
+  "lat": -7.8287936,
+  "lng": -78.0487381,
+  "radio": 100
+ },
+ {
+  "id": 92,
+  "codigo": "AG-092",
+  "nombre": "Oficina Chiclayo",
+  "departamento": "Lambayeque",
+  "direccion": "Av. Sáenz Peña N° 1025",
+  "lat": -6.7732897,
+  "lng": -79.8360747,
+  "radio": 100
+ },
+ {
+  "id": 93,
+  "codigo": "AG-093",
+  "nombre": "Oficina Miraflores",
+  "departamento": "Lima",
+  "direccion": "Av. Ricardo Palma 341 Of. 1002-1003 piso 10 - Edificio Platino",
+  "lat": -12.1627876,
+  "lng": -76.9633687,
+  "radio": 100
+ },
+ {
+  "id": 94,
+  "codigo": "AG-094",
+  "nombre": "Oficina Cerro de Pasco",
+  "departamento": "Pasco",
+  "direccion": "Av. Daniel Alcides Carrión N° 210, Urb. San Juan Pampa",
+  "lat": -10.6835926,
+  "lng": -76.2561123,
+  "radio": 100
+ },
+ {
+  "id": 95,
+  "codigo": "AG-095",
+  "nombre": "Oficina Oxapampa",
+  "departamento": "Pasco",
+  "direccion": "Calle Bolognesi N° 343",
+  "lat": -10.333333,
+  "lng": -75.083333,
+  "radio": 100
+ },
+ {
+  "id": 96,
+  "codigo": "AG-096",
+  "nombre": "Oficina Villarica",
+  "departamento": "Pasco",
+  "direccion": "Av. Leopoldo Krausse Nº 435",
+  "lat": -10.673775,
+  "lng": -75.1956911,
+  "radio": 100
+ },
+ {
+  "id": 97,
+  "codigo": "AG-097",
+  "nombre": "EOB Juanjui",
+  "departamento": "San Martín",
+  "direccion": "Jr. Huallaga N° 835",
+  "lat": -7.1865577,
+  "lng": -76.7379005,
+  "radio": 100
+ },
+ {
+  "id": 98,
+  "codigo": "AG-098",
+  "nombre": "EOB Picota",
+  "departamento": "San Martín",
+  "direccion": "Av. Fernando Velaunde Terry S/N",
+  "lat": -6.8832963,
+  "lng": -76.2469149,
+  "radio": 100
+ },
+ {
+  "id": 99,
+  "codigo": "AG-099",
+  "nombre": "EOB Tocache",
+  "departamento": "San Martín",
+  "direccion": "Jr. Progreso Nº 355",
+  "lat": -8.2211777,
+  "lng": -76.7026341,
+  "radio": 100
+ },
+ {
+  "id": 100,
+  "codigo": "AG-100",
+  "nombre": "Oficina Coronel Gregorio Albarracin",
+  "departamento": "Tacna",
+  "direccion": "Asociacion de Vivienda Villa del Periodista LOTE N° 001, MZ-B",
+  "lat": -18.103332,
+  "lng": -70.2199356,
+  "radio": 100
+ },
+ {
+  "id": 101,
+  "codigo": "AG-101",
+  "nombre": "Oficina Atalaya",
+  "departamento": "Ucayali",
+  "direccion": "Jr. Rimac Mz. 24 Lt. C",
+  "lat": -10.4800478,
+  "lng": -73.0982573,
+  "radio": 100
+ },
+ {
+  "id": 102,
+  "codigo": "AG-102",
+  "nombre": "EOB San Alejandro",
+  "departamento": "Ucayali",
+  "direccion": "Carretera Federico Basadre Mz. F Lt. 15",
+  "lat": -8.829847,
+  "lng": -75.2162884,
+  "radio": 100
+ }
+]

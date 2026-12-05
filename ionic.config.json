@@ -1,0 +1,7 @@
+{
+  "name": "GeOperaciones-App",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}

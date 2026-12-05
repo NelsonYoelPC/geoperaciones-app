@@ -1,0 +1,51 @@
+# Compila el APK de Android en los servidores de GitHub (no hace falta Android Studio en la PC).
+# Resultado: pestaña "Actions" → la ejecución → "Artifacts" → GeOperaciones-apk-prueba.
+name: Compilar APK Android
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - uses: android-actions/setup-android@v3
+
+      - name: Instalar dependencias
+        run: npm ci
+
+      - name: Compilar la web (modo prueba, con diagnóstico)
+        run: npm run build
+        env:
+          VITE_USAR_SIMULADO: 'true'
+          VITE_DIAGNOSTICO: 'true'
+
+      - name: Copiar la web al proyecto Android
+        run: npx cap sync android
+
+      - name: Compilar APK
+        working-directory: android
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug --no-daemon
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: GeOperaciones-apk-prueba
+          path: android/app/build/outputs/apk/debug/app-debug.apk
+          retention-days: 30

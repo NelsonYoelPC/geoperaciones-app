@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">GeOperaciones</string>
+    <string name="title_activity_main">GeOperaciones</string>
+    <string name="package_name">pe.geoperaciones.app</string>
+    <string name="custom_url_scheme">pe.geoperaciones.app</string>
+    <!-- Notificación fija del seguimiento (plugin background-geolocation) -->
+    <string name="capacitor_background_geolocation_notification_channel_name">Sesión activa</string>
+</resources>
