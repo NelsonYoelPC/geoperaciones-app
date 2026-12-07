@@ -11,6 +11,9 @@
     </ion-header>
 
     <ion-content>
+      <ion-refresher slot="fixed" @ion-refresh="alDeslizar($event)">
+        <ion-refresher-content pulling-text="Desliza para actualizar" refreshing-spinner="crescent" />
+      </ion-refresher>
       <p class="ion-padding-horizontal ayuda">
         Estando <b>dentro de la agencia</b>, elígela en la lista y presiona <b>Fijar aquí</b>. Su ubicación se reemplaza por la de tu celular.
       </p>
@@ -43,10 +46,11 @@
 <script setup lang="ts">
 import {
   IonAlert, IonButton, IonButtons, IonContent, IonHeader, IonItem, IonLabel, IonList, IonMenuButton, IonPage,
-  IonSearchbar, IonSpinner, IonTitle, IonToast, IonToolbar, onIonViewWillEnter,
+  IonRefresher, IonRefresherContent, IonSearchbar, IonSpinner, IonTitle, IonToast, IonToolbar, onIonViewWillEnter,
 } from '@ionic/vue';
 import { computed, ref } from 'vue';
 
+import { useActualizar } from '@/composables/actualizar';
 import { api } from '@/services/api';
 import { posicionActual } from '@/services/seguimiento';
 import { sesion } from '@/services/sesion';
@@ -105,14 +109,17 @@ async function fijar() {
   }
 }
 
-onIonViewWillEnter(async () => {
+async function cargarAgencias() {
   if (!sesion.value) return;
   try {
     agencias.value = await api.agencias(sesion.value.token);
   } catch (e) {
     avisar((e as Error).message, false);
   }
-});
+}
+
+onIonViewWillEnter(cargarAgencias);
+const { alDeslizar } = useActualizar(cargarAgencias);
 </script>
 
 <style scoped>

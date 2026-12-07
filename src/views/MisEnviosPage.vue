@@ -8,6 +8,9 @@
     </ion-header>
 
     <ion-content class="ion-padding">
+      <ion-refresher slot="fixed" @ion-refresh="alDeslizar($event)">
+        <ion-refresher-content pulling-text="Desliza para actualizar" refreshing-spinner="crescent" />
+      </ion-refresher>
       <div class="cabecera-mes">
         <ion-button fill="clear" aria-label="Mes anterior" @click="cambiarMes(-1)"><ion-icon slot="icon-only" :icon="chevronBack" /></ion-button>
         <h2>{{ MESES[mes - 1] }} {{ anio }}</h2>
@@ -56,15 +59,16 @@
 
 <script setup lang="ts">
 import {
-  IonMenuButton, IonButton, IonButtons, IonCard, IonCardContent, IonContent, IonHeader, IonIcon, IonPage, IonText,
-  IonTitle, IonToolbar, onIonViewWillEnter,
+  IonMenuButton, IonButton, IonButtons, IonCard, IonCardContent, IonContent, IonHeader, IonIcon, IonPage, IonRefresher,
+  IonRefresherContent, IonText, IonTitle, IonToolbar, onIonViewWillEnter,
 } from '@ionic/vue';
 import { chevronBack, chevronForward } from 'ionicons/icons';
 import { computed, ref } from 'vue';
 
 import { api } from '@/services/api';
 import { sesion } from '@/services/sesion';
-import { seguimiento } from '@/services/seguimiento';
+import { useActualizar } from '@/composables/actualizar';
+import { refrescarConfiguracion, seguimiento } from '@/services/seguimiento';
 import type { DiaConEnvio, Feriado } from '@/services/types';
 import { DIAS_SEMANA, fechaISO, MESES } from '@/utils/fechas';
 
@@ -96,9 +100,10 @@ const dias = computed<Dia[]>(() => {
     const envio = envios.value.find((e) => e.fecha === fecha);
     const feriado = feriados.value.find((f) => f.fecha === fecha);
     let estado: Estado;
-    if (fecha > hoy || fecha < alta) estado = 'sin-dato';
-    else if (envio) estado = 'ok';
+    // El feriado se muestra siempre (también si es un día futuro, p. ej. mañana).
+    if (envio) estado = 'ok';
     else if (feriado) estado = 'feriado';
+    else if (fecha > hoy || fecha < alta) estado = 'sin-dato';
     else if (!laborables.includes(d.getDay())) estado = 'no-laboral';
     else if (fecha === hoy) estado = 'pendiente';
     else estado = 'falta';
@@ -118,7 +123,11 @@ async function cargar() {
   error.value = '';
   try {
     const t = sesion.value.token;
-    [envios.value, feriados.value] = await Promise.all([api.misEnvios(t, anio.value, mes.value), api.feriados(t, anio.value)]);
+    [envios.value, feriados.value] = await Promise.all([
+      api.misEnvios(t, anio.value, mes.value),
+      api.feriados(t, anio.value),
+      refrescarConfiguracion(),
+    ]);
     seleccionado.value = dias.value.find((d) => d.fecha === fechaISO()) ?? null;
   } catch (e) {
     error.value = (e as Error).message;
@@ -136,6 +145,7 @@ function cambiarMes(delta: number) {
 }
 
 onIonViewWillEnter(cargar);
+const { alDeslizar } = useActualizar(cargar);
 </script>
 
 <style scoped>

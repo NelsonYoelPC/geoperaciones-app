@@ -96,6 +96,11 @@ function token(): string {
   return sesion.value.token;
 }
 
+/** Vuelve a leer la configuración del servidor (hora de fin, intervalo, días laborables). */
+export function refrescarConfiguracion(): Promise<Configuracion> {
+  return configuracion();
+}
+
 async function configuracion(): Promise<Configuracion> {
   try {
     seguimiento.config = await api.configuracion(token());

@@ -8,6 +8,9 @@
     </ion-header>
 
     <ion-content class="ion-padding">
+      <ion-refresher slot="fixed" @ion-refresh="alDeslizar($event)">
+        <ion-refresher-content pulling-text="Desliza para actualizar" refreshing-spinner="crescent" />
+      </ion-refresher>
       <div class="bienvenida">
         <p class="saludo">Hola, <b>{{ sesion?.usuario.nombre }}</b></p>
         <p class="fecha">{{ hoy }}</p>
@@ -47,14 +50,16 @@
 
 <script setup lang="ts">
 import {
-  IonButton, IonButtons, IonContent, IonHeader, IonIcon, IonMenuButton, IonPage, IonSpinner, IonTitle, IonToast, IonToolbar,
+  IonButton, IonButtons, IonContent, IonHeader, IonIcon, IonMenuButton, IonPage, IonRefresher, IonRefresherContent, IonSpinner,
+  IonTitle, IonToast, IonToolbar,
   useIonRouter,
 } from '@ionic/vue';
 import { calendarOutline, checkmarkCircle, navigateCircleOutline } from 'ionicons/icons';
 import { computed, ref } from 'vue';
 
 import { DIAGNOSTICO_HABILITADO } from '@/services/api';
-import { enviarLocalizacion, seguimiento } from '@/services/seguimiento';
+import { useActualizar } from '@/composables/actualizar';
+import { enviarLocalizacion, refrescarConfiguracion, seguimiento } from '@/services/seguimiento';
 import { sesion } from '@/services/sesion';
 import { horaCorta } from '@/utils/fechas';
 
@@ -65,6 +70,11 @@ const colorMensaje = ref<'success' | 'danger'>('success');
 const hoy = computed(() =>
   new Date().toLocaleDateString('es-PE', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }),
 );
+
+// Deslizar hacia abajo o volver a la app: relee la configuración del panel (hora de fin, intervalo, días).
+const { alDeslizar } = useActualizar(async () => {
+  await refrescarConfiguracion();
+});
 
 async function enviar() {
   try {
