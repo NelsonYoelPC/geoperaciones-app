@@ -22,6 +22,11 @@ async function pedir<T>(ruta: string, opciones: { metodo?: string; token?: strin
   } catch {
     throw new ApiError('Sin conexión con el servidor.', true);
   }
+  if (r.status === 401 && opciones.token) {
+    // Token inválido: el usuario fue desactivado o su sesión se cerró desde el panel.
+    window.dispatchEvent(new CustomEvent('geo-sesion-vencida'));
+    throw new ApiError('Tu sesión se cerró. Vuelve a ingresar.');
+  }
   if (r.status === 204) return undefined as T;
   const datos = await r.json().catch(() => ({}));
   if (!r.ok) throw new ApiError(datos.message ?? `Error del servidor (${r.status}).`, r.status >= 500);

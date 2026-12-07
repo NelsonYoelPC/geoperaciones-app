@@ -32,10 +32,13 @@ jobs:
       - name: Instalar dependencias
         run: npm ci
 
-      - name: Compilar la web (modo prueba, con diagnóstico)
+      # Servidor: variable del repositorio API_URL (Settings → Secrets and variables → Actions → Variables).
+      # Si no existe, usa el Laravel de la PC en la red local.
+      - name: Compilar la web (conectada a Laravel, con diagnóstico)
         run: npm run build
         env:
-          VITE_USAR_SIMULADO: 'true'
+          VITE_USAR_SIMULADO: 'false'
+          VITE_API_URL: ${{ vars.API_URL || 'http://192.168.1.38:8000' }}
           VITE_DIAGNOSTICO: 'true'
 
       - name: Copiar la web al proyecto Android
