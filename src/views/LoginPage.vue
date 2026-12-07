@@ -3,8 +3,9 @@
     <ion-content class="ion-padding" :fullscreen="true">
       <div class="contenedor">
         <div class="marca">
-          <ion-icon :icon="locationSharp" class="logo" />
+          <logo-andes class="logo" />
           <h1>GeOperaciones</h1>
+          <span class="empresa">Caja Los Andes</span>
           <p>Ingresa con el usuario que te asignó el Administrador.</p>
         </div>
 
@@ -40,12 +41,12 @@
 
 <script setup lang="ts">
 import {
-  IonButton, IonContent, IonIcon, IonInput, IonInputPasswordToggle, IonItem, IonList, IonPage, IonSpinner, IonText,
+  IonButton, IonContent, IonInput, IonInputPasswordToggle, IonItem, IonList, IonPage, IonSpinner, IonText,
   useIonRouter,
 } from '@ionic/vue';
-import { locationSharp } from 'ionicons/icons';
 import { ref } from 'vue';
 
+import LogoAndes from '@/components/LogoAndes.vue';
 import { api, USAR_SIMULADO } from '@/services/api';
 import { guardarSesion } from '@/services/sesion';
 import { reanudar } from '@/services/seguimiento';
@@ -76,10 +77,11 @@ async function ingresar() {
 <style scoped>
 .contenedor { max-width: 420px; margin: 0 auto; padding-top: 12vh; }
 .marca { text-align: center; margin-bottom: 24px; }
-.logo { font-size: 64px; color: var(--ion-color-primary); }
-.marca h1 { margin: 8px 0 4px; font-weight: 700; }
+.logo { display: block; width: 96px; height: 96px; margin: 0 auto; filter: drop-shadow(0 12px 24px rgba(0, 203, 255, 0.35)); }
+.marca h1 { margin: 14px 0 0; font-weight: 800; color: var(--geo-navy); }
+.empresa { display: inline-block; margin: 2px 0 10px; font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #64748b; border-bottom: 3px solid var(--geo-yellow); padding-bottom: 2px; }
 .marca p { color: var(--ion-color-medium); margin: 0; }
-.formulario { border-radius: 12px; margin-bottom: 16px; }
+.formulario { border-radius: 14px; margin-bottom: 16px; border: 1px solid #e3e9f0; }
 .error { text-align: center; }
 .ayuda { margin-top: 32px; font-size: 13px; text-align: center; color: var(--ion-color-medium); line-height: 1.6; }
 </style>

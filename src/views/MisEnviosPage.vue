@@ -1,8 +1,8 @@
 <template>
   <ion-page>
     <ion-header>
-      <ion-toolbar color="primary">
-        <ion-buttons slot="start"><ion-back-button default-href="/inicio" text="" /></ion-buttons>
+      <ion-toolbar>
+        <ion-buttons slot="start"><ion-menu-button /></ion-buttons>
         <ion-title>Mis envíos</ion-title>
       </ion-toolbar>
     </ion-header>
@@ -56,7 +56,7 @@
 
 <script setup lang="ts">
 import {
-  IonBackButton, IonButton, IonButtons, IonCard, IonCardContent, IonContent, IonHeader, IonIcon, IonPage, IonText,
+  IonMenuButton, IonButton, IonButtons, IonCard, IonCardContent, IonContent, IonHeader, IonIcon, IonPage, IonText,
   IonTitle, IonToolbar, onIonViewWillEnter,
 } from '@ionic/vue';
 import { chevronBack, chevronForward } from 'ionicons/icons';

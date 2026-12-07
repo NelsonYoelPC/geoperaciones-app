@@ -1,12 +1,9 @@
 <template>
   <ion-page>
     <ion-header>
-      <ion-toolbar color="primary">
-        <ion-buttons v-if="sesion?.usuario.puede_enviar_localizacion" slot="start"><ion-back-button default-href="/inicio" text="" /></ion-buttons>
-        <ion-title>Fijar ubicación de agencia</ion-title>
-        <ion-buttons slot="end">
-          <ion-button aria-label="Cerrar sesión" @click="salir"><ion-icon slot="icon-only" :icon="logOutOutline" /></ion-button>
-        </ion-buttons>
+      <ion-toolbar>
+        <ion-buttons slot="start"><ion-menu-button /></ion-buttons>
+        <ion-title>Fijar ubicación</ion-title>
       </ion-toolbar>
       <ion-toolbar>
         <ion-searchbar v-model="filtro" placeholder="Buscar agencia o departamento" />
@@ -45,19 +42,17 @@
 
 <script setup lang="ts">
 import {
-  IonAlert, IonBackButton, IonButton, IonButtons, IonContent, IonHeader, IonIcon, IonItem, IonLabel, IonList, IonPage,
-  IonSearchbar, IonSpinner, IonTitle, IonToast, IonToolbar, onIonViewWillEnter, useIonRouter,
+  IonAlert, IonButton, IonButtons, IonContent, IonHeader, IonItem, IonLabel, IonList, IonMenuButton, IonPage,
+  IonSearchbar, IonSpinner, IonTitle, IonToast, IonToolbar, onIonViewWillEnter,
 } from '@ionic/vue';
-import { logOutOutline } from 'ionicons/icons';
 import { computed, ref } from 'vue';
 
 import { api } from '@/services/api';
-import { borrarSesion, sesion } from '@/services/sesion';
-import { alCerrarSesion, posicionActual } from '@/services/seguimiento';
+import { posicionActual } from '@/services/seguimiento';
+import { sesion } from '@/services/sesion';
 import type { Agencia, Posicion } from '@/services/types';
 import { distanciaMetros } from '@/utils/geo';
 
-const router = useIonRouter();
 const agencias = ref<Agencia[]>([]);
 const filtro = ref('');
 const fijando = ref<number | null>(null);
@@ -108,14 +103,6 @@ async function fijar() {
   } finally {
     fijando.value = null;
   }
-}
-
-async function salir() {
-  const token = sesion.value?.token;
-  await alCerrarSesion();
-  if (token) await api.logout(token).catch(() => undefined);
-  await borrarSesion();
-  router.replace('/login');
 }
 
 onIonViewWillEnter(async () => {

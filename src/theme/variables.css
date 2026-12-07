@@ -1,2 +1,50 @@
-/* For information on how to create your own theme, please refer to:
-http://ionicframework.com/docs/theming/ */
+/* Tema GeOperaciones – fondo blanco con los colores de Caja Los Andes */
+:root {
+  --geo-navy: #003462;
+  --geo-cyan: #00cbff;
+  --geo-yellow: #ffd000;
+
+  --ion-color-primary: #003462;
+  --ion-color-primary-rgb: 0, 52, 98;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #002e56;
+  --ion-color-primary-tint: #1a4872;
+
+  --ion-color-secondary: #00cbff;
+  --ion-color-secondary-rgb: 0, 203, 255;
+  --ion-color-secondary-contrast: #003462;
+  --ion-color-secondary-contrast-rgb: 0, 52, 98;
+  --ion-color-secondary-shade: #00b3e0;
+  --ion-color-secondary-tint: #1ad0ff;
+
+  --ion-color-tertiary: #ffd000;
+  --ion-color-tertiary-rgb: 255, 208, 0;
+  --ion-color-tertiary-contrast: #003462;
+  --ion-color-tertiary-contrast-rgb: 0, 52, 98;
+  --ion-color-tertiary-shade: #e0b700;
+  --ion-color-tertiary-tint: #ffd51a;
+
+  --ion-background-color: #ffffff;
+  --ion-background-color-rgb: 255, 255, 255;
+  --ion-text-color: #1e293b;
+  --ion-text-color-rgb: 30, 41, 59;
+  --ion-toolbar-background: #ffffff;
+  --ion-toolbar-color: #003462;
+  --ion-item-background: #ffffff;
+  --ion-font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* Encabezado blanco con línea celeste/amarilla de la marca */
+ion-header ion-toolbar:first-of-type {
+  --border-width: 0;
+  --min-height: 58px;
+  border-bottom: 3px solid transparent;
+  border-image: linear-gradient(90deg, var(--geo-cyan) 0 70%, var(--geo-yellow) 70% 100%) 1;
+}
+ion-header { box-shadow: 0 2px 10px rgba(0, 52, 98, 0.06); }
+ion-title { font-weight: 700; color: var(--geo-navy); }
+ion-menu-button, ion-back-button { --color: var(--geo-navy); }
+
+/* Botones redondeados */
+ion-button { --border-radius: 12px; font-weight: 600; text-transform: none; letter-spacing: 0; }
